@@ -1,0 +1,21 @@
+{
+  "name": "customer-support-skills",
+  "description": "Customer service and help desk teams who need clear ticket replies, calmer angry customers, fair refunds and a help center that answers questions. 19 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/customer-support-skills/",
+  "repository": "https://github.com/asimcreative/customer-support-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "customer-support",
+    "customer-service",
+    "help-desk"
+  ]
+}

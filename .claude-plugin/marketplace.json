@@ -1,0 +1,16 @@
+{
+  "name": "customer-support-skills",
+  "description": "Customer service and help desk teams who need clear ticket replies, calmer angry customers, fair refunds and a help center that answers questions. 19 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "customer-support-skills",
+      "source": "./",
+      "description": "Customer service and help desk teams who need clear ticket replies, calmer angry customers, fair refunds and a help center that answers questions. 19 skills.",
+      "category": "productivity"
+    }
+  ]
+}

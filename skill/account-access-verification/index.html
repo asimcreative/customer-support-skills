@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Identity Verification and Account Takeover Prevention: free agent skill | Customer Support Skills</title>
+<meta name="description" content="Checks that a person asking support to change a login email, reset two-factor, add a user, share account details or send a refund to a new card really owns...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/customer-support-skills/skill/account-access-verification/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Customer Support Skills">
+<meta property="og:title" content="Customer Identity Verification and Account Takeover Prevention: free agent skill | Customer Support Skills">
+<meta property="og:description" content="Checks that a person asking support to change a login email, reset two-factor, add a user, share account details or send a refund to a new card really owns the account, spots social engineering and...">
+<meta property="og:url" content="https://asimcreative.github.io/customer-support-skills/skill/account-access-verification/">
+<meta property="og:image" content="https://asimcreative.github.io/customer-support-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Customer Support Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/customer-support-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f4e5f'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/customer-support-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Customer Identity Verification and Account Takeover Prevention","name":"Customer Identity Verification and Account Takeover Prevention","description":"Checks that a person asking support to change a login email, reset two-factor, add a user, share account details or send a refund to a new card really owns the account, spots social engineering and replies without leaking data. Use when someone asks \"how do I verify a customer's identity\", \"customer is locked out and wants the email changed\", \"is this an account takeover attempt\", \"account recovery request\", \"reset 2FA for a customer\" or \"identity verification for support\".","url":"https://asimcreative.github.io/customer-support-skills/skill/account-access-verification/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"account access verification, customer-support, customer-service, help-desk, helpdesk, support-tickets","isPartOf":{"@type":"CreativeWork","name":"Customer Support Skills","url":"https://asimcreative.github.io/customer-support-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/customer-support-skills/skill/account-access-verification/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Customer Support Skills","item":"https://asimcreative.github.io/customer-support-skills/"},{"@type":"ListItem","position":2,"name":"Customer Identity Verification and Account Takeover Prevention","item":"https://asimcreative.github.io/customer-support-skills/skill/account-access-verification/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Customer Support Skills</a> / Customer Identity Verification and Account Takeover Prevention</nav>
+<h1>Customer Identity Verification and Account Takeover Prevention</h1>
+<p>Checks that a person asking support to change a login email, reset two-factor, add a user, share account details or send a refund to a new card really owns the account, spots social engineering and replies without leaking data. Use when someone asks &quot;how do I verify a customer's identity&quot;, &quot;customer is locked out and wants the email changed&quot;, &quot;is this an account takeover attempt&quot;, &quot;account recovery request&quot;, &quot;reset 2FA for a customer&quot; or &quot;identity verification for support&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/customer-support-skills/blob/main/skills/account-access-verification/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>Support desks are a common target for account takeover. An attacker does not need to break a password if a helpful agent will change the email for them. This skill helps the agent apply the company's verification process to a request, spot the signs of social engineering, and reply without giving away anything useful. It is defensive: it protects the customer and the company.</p>
+<h2 id="requests-that-need-verification">Requests that need verification</h2>
+<p>Treat any of these as high risk, whatever the tone of the message:</p>
+<ul><li>Changing the login email, phone number or two-factor method.</li><li>Removing or resetting two-factor authentication.</li><li>Adding a new user or admin, or transferring ownership.</li><li>Sharing account details: billing history, addresses, linked payment methods, order contents.</li><li>Sending a refund or payout to a different method than the original.</li><li>Exporting or deleting account data.</li></ul>
+<p>Low-risk requests, such as &quot;how does this feature work&quot;, need no checks. Do not make customers prove identity for a general question.</p>
+<h2 id="use-the-company-s-checks-in-order">Use the company's checks, in order</h2>
+<p>Ask the user for their written verification policy. The agent must not invent its own checks or skip steps because the story is convincing. Typical policies rely on things like:</p>
+<ul><li>The request arriving from inside a logged-in session, or confirmed by a reply from the email address already on the account. A &quot;From&quot; line alone proves little, because sender addresses can be forged. Reply to the address on file rather than trusting the header, and ask the user whether their help desk shows email authentication results.</li><li>A confirmation link or code sent to the existing contact method, not to a new one supplied in the request.</li><li>Facts only the real owner would know that are not easy to find publicly, checked against the record. The agent never reveals the correct answer when one is wrong. These are the weakest check: names, addresses and recent orders often leak or can be found, so they should support a possession check, not replace it.</li><li>For high-value accounts, a documented manual review by a named team.</li></ul>
+<p>If there is no written policy, tell the user this is a gap and suggest they agree one with whoever owns security, before handling the request. In the meantime, treat the request as unverified.</p>
+<p>Identity documents are sensitive personal data. Many jurisdictions regulate how they may be collected and stored. Collect them only if the company's policy says to, through the approved secure channel, never as an email attachment the agent forwards around.</p>
+<h2 id="signs-of-social-engineering">Signs of social engineering</h2>
+<p>None of these proves fraud alone. Several together should slow everything down.</p>
+<ul><li>Urgency and pressure: &quot;I need this in five minutes or I lose a client.&quot;</li><li>Asking to send codes or links to a new address &quot;because the old one was hacked&quot;.</li><li>A story that explains away every check: &quot;I lost my phone and changed my email and my card.&quot;</li><li>Contact from a new channel or address that does not match the account, especially a free email lookalike of a business domain.</li><li>Asking what details are on file, rather than offering them.</li><li>Anger or flattery aimed at getting the agent to bend the rule.</li><li>Several attempts with different stories or from different addresses.</li><li>A phone number that was recently changed or ported, or a claim that the old phone &quot;stopped working&quot;. Codes sent by text message are weaker when the number itself may have been taken over.</li></ul>
+<p>A real owner locked out is also stressed and also in a hurry. Be kind in tone and firm in process. The check protects them too.</p>
+<h2 id="replying-without-leaking">Replying without leaking</h2>
+<p>The reply must not confirm or reveal information to someone who has not passed the checks:</p>
+<ul><li>Do not confirm whether an email address has an account, unless the policy allows it.</li><li>Do not repeat back partial card numbers, addresses or names on the account.</li><li>Do not say which check failed; say verification could not be completed and how to try again.</li><li>Send confirmation codes and links only to the contact method already on file.</li></ul>
+<p>Hypothetical reply to an unverified email change request:</p>
+<pre><code class="language-text">Hi,
+
+Thanks for getting in touch. To protect the account, I can only change the login email after the request is confirmed from the address already on file.
+
+I have sent a confirmation link to that address. Once it is approved, the change goes ahead. If you no longer have access to that inbox, reply here and I will explain the recovery process.
+
+Lena</code></pre>
+<h2 id="when-it-looks-like-an-attack">When it looks like an attack</h2>
+<ul><li>Do not make the change.</li><li>Record what happened in the ticket's internal notes: request, signals, channel, time.</li><li>Tell the user so they can follow the company process: alert the security owner, and possibly warn the real owner through the contact method on file.</li><li>If the account may already be compromised, the response is an incident, handled by the people the company names for it.</li></ul>
+<h2 id="ask-before-acting">Ask before acting</h2>
+<p>The agent never changes contact details, removes two-factor, adds users, issues refunds to a new method, or shares account data on its own. It recommends a step under the policy; the user confirms the checks were passed and approves the change.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/customer-support-skills --skill account-access-verification</code></pre><p>Or copy the <code>skills/account-access-verification</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#requests-that-need-verification">Requests that need verification</a></li><li><a href="#use-the-company-s-checks-in-order">Use the company's checks, in order</a></li><li><a href="#signs-of-social-engineering">Signs of social engineering</a></li><li><a href="#replying-without-leaking">Replying without leaking</a></li><li><a href="#when-it-looks-like-an-attack">When it looks like an attack</a></li><li><a href="#ask-before-acting">Ask before acting</a></li></ul></div>
+<div class="box"><h2>More Customer Support Skills</h2><ul><li><a href="../angry-customer-de-escalation/">How to Respond to an Angry Customer</a></li><li><a href="../bug-report-from-ticket/">Write a Bug Report From a Customer Support Ticket</a></li><li><a href="../feature-request-handling/">Reply to Customer Feature Requests and Track Them</a></li><li><a href="../help-center-article-writer/">Help Center and Knowledge Base Article Writer</a></li><li><a href="../help-center-gap-audit/">Knowledge Base Audit to Find Missing and Outdated Help Articles</a></li><li><a href="../live-chat-replies/">Live Chat Customer Service Replies and Scripts</a></li><li><a href="../outage-customer-updates/">Outage Communication and Status Page Updates for Customers</a></li><li><a href="../privacy-request-routing/">Handle Data Access and Deletion Requests in Customer Support</a></li><li><a href="../public-review-response/">Respond to Negative Reviews and Social Media Complaints</a></li><li><a href="../refund-request-handling/">Refund Request Handling and Polite Refund Denial Replies</a></li><li><a href="../support-macro-library/">Support Macros and Canned Responses Library</a></li><li><a href="../support-metrics-report/">Customer Support Metrics Report for First Response Time, CSAT and Backlog</a></li><li><a href="../support-quality-review/">Support Ticket QA Scorecard and Agent Coaching</a></li><li><a href="../support-voice-guide/">Customer Support Tone of Voice and Style Guide</a></li><li><a href="../ticket-backlog-cleanup/">Clear a Support Ticket Backlog</a></li><li><a href="../ticket-escalation-handoff/">Ticket Escalation and Handoff Notes</a></li><li><a href="../ticket-reply-writer/">Customer Support Ticket Reply Writer</a></li><li><a href="../ticket-triage-tagging/">Support Ticket Triage, Prioritization and Tagging</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

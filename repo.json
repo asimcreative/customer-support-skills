@@ -1,0 +1,84 @@
+{
+  "name": "customer-support-skills",
+  "title": "Customer Support Skills",
+  "headline": "customer service and help desk teams who need clear ticket replies, calmer angry customers, fair refunds and a help center that answers questions",
+  "description": "Customer support agent skills: ticket replies, refunds, escalation, QA",
+  "intro": "Customer Support Skills is a free, open-source collection of 19 agent skills for customer service and help desk work: writing ticket replies, responding to angry customers, handling refund requests, escalating tickets, building canned responses, writing knowledge base articles and reporting support metrics such as first response time and CSAT. Each skill is a SKILL.md file that teaches an AI agent what to find out first, the order of work, the traps and the checks for one support task, and it drafts for a person to approve. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For support agents, team leads and founders who answer customers themselves, from a one-person shop to a growing help desk team. You get skills that draft replies a customer can act on without writing back, turn angry threads around, write escalation notes engineers can use, decide refunds against the written policy and the customer's legal rights, protect accounts from takeover, and grow a help center from real tickets. The agent drafts and checks; a person on the team approves and sends every reply, refund and account change.",
+  "accent": "#1f4e5f",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "customer-support",
+    "customer-service",
+    "help-desk",
+    "helpdesk",
+    "support-tickets",
+    "ticketing",
+    "knowledge-base",
+    "help-center",
+    "canned-responses",
+    "customer-experience",
+    "live-chat",
+    "support-metrics",
+    "csat",
+    "ticket-triage",
+    "ai-customer-service"
+  ],
+  "tryFirst": [
+    {
+      "problem": "A customer sent a long, confusing email and I don't know how to answer so they don't have to write back.",
+      "skill": "ticket-reply-writer"
+    },
+    {
+      "problem": "This customer is furious and says they will leave a bad review. What do I say?",
+      "skill": "angry-customer-de-escalation"
+    },
+    {
+      "problem": "They want a refund outside our policy. Should we say yes, and how do I say no nicely?",
+      "skill": "refund-request-handling"
+    },
+    {
+      "problem": "Someone emailed saying they're locked out and asked us to change the account email. Is that safe?",
+      "skill": "account-access-verification"
+    },
+    {
+      "problem": "Our site is down and tickets are pouring in. What do we post on the status page?",
+      "skill": "outage-customer-updates"
+    },
+    {
+      "problem": "We have hundreds of unanswered tickets after the holidays. Where do we start?",
+      "skill": "ticket-backlog-cleanup"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do you respond to an angry customer?",
+      "a": "Restate their problem in specific words, including what it cost them, own the part that was the company's fault once and plainly, then give a concrete fix or a real choice with a time for the next step. Keep it short, and set a calm boundary if the messages become abusive."
+    },
+    {
+      "q": "What makes a good customer support reply?",
+      "a": "It answers the real question in the first lines, gives numbered steps using the exact labels on screen, says what happens next and when, and gives one clear way to come back. The test is whether the customer can act without writing back."
+    },
+    {
+      "q": "How do I say no to a refund request politely?",
+      "a": "Give the decision in the first two lines, explain the reason in plain words, and offer the best alternative the policy allows, such as credit or a plan change. Check first that the customer has no legal right to a refund where they live, because consumer law can override store policy."
+    },
+    {
+      "q": "When should a support ticket be escalated?",
+      "a": "When the fix needs access or authority the current person does not have, when it is a likely bug or security issue affecting others, or when someone's safety or a legal threat is involved. Escalate with a handoff note that states the impact, the exact ask and what was already tried."
+    },
+    {
+      "q": "How do you calculate first response time?",
+      "a": "Measure the time from when the ticket was created to the first public reply from a person, not an automatic acknowledgement, and say whether you count calendar hours or business hours. Report the median and the 90th percentile rather than the average, and show the unanswered backlog next to it, because tickets with no reply yet are left out of the number."
+    },
+    {
+      "q": "Can these skills send replies or issue refunds by themselves?",
+      "a": "No. The skills tell the agent to draft and check, then hand over to a person. Sending replies, issuing refunds, changing accounts, bulk actions and public posts all wait for the user's explicit approval."
+    }
+  ]
+}
